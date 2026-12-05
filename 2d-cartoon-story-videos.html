@@ -242,7 +242,7 @@ var seen=false;new IntersectionObserver(function(e){if(e[0].isIntersecting&&!see
 car.scrollLeft=0;})();
 (function(){document.documentElement.classList.add('nojs');if('IntersectionObserver' in window){document.documentElement.classList.remove('nojs');var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1});document.querySelectorAll('.rv').forEach(function(el){io.observe(el)})}})();
 </script>
-<script>(function(){var end=new Date('2026-12-05T06:00:00+06:00').getTime(),bf=document.getElementById('bf'),pr=document.querySelector('.promo'),old=pr.innerHTML;
+<script>(function(){var end=new Date('2026-12-07T06:00:00+06:00').getTime(),bf=document.getElementById('bf'),pr=document.querySelector('.promo'),old=pr.innerHTML;
 function t(){var d=end-Date.now();if(d<=0){if(bf)bf.style.display='none';[].forEach.call(document.querySelectorAll('.bf5'),function(e){e.style.display='none'});pr.innerHTML=old;return false}
 pr.innerHTML='LAST CALL: <b>50% off</b> with code <b>TOWN50</b> ends 7 PM EST';
 var s=Math.floor(d/1e3);document.getElementById('bd').textContent=Math.floor(s/86400);document.getElementById('bh').textContent=Math.floor(s%86400/3600);document.getElementById('bm').textContent=Math.floor(s%3600/60);document.getElementById('bs').textContent=s%60;return true}
