@@ -226,18 +226,65 @@ footer p,footer a{color:var(--mut);font-size:14px}footer a:hover{color:var(--red
 .pbk p{color:var(--mut);font-size:14px;margin:12px 0 0}
 @media(max-width:860px){.cg.c3,.cg.c4{grid-template-columns:1fr 1fr}.fn{grid-template-columns:1fr 1fr}.fn div:nth-child(2)::after{display:none}.of{grid-template-columns:1fr}.toc{grid-template-columns:1fr}}
 @media(max-width:560px){.cg.c3,.cg.c4,.fn{grid-template-columns:1fr}.fn div::after{display:none!important}.sg{gap:8px}.sg div{padding:16px 6px}.gb .logo{font-size:12.5px;letter-spacing:.1em}.cta .btn{width:100%}.rd p{font-size:16.5px}}
+
+.pf{display:grid;grid-template-columns:1.3fr 1fr;gap:22px;margin-top:34px;text-align:left;align-items:center}
+.pfc1{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 22px 18px}
+.pfc1>small{color:var(--mut);font-size:13.5px;font-weight:600}
+.big{display:block;font-size:clamp(34px,5vw,52px);letter-spacing:-.04em;line-height:1.05;margin:6px 0 4px}
+.big em{font-style:normal;color:var(--red)}
+.big span{font-size:.42em;color:var(--mut);font-weight:600;letter-spacing:-.01em}
+.ch{position:relative;padding-top:50px;margin-top:6px}
+.plot{position:relative;height:210px;border-bottom:1px solid #2A2A2E}
+.bars{position:absolute;inset:0;display:flex;align-items:flex-end;gap:3px}
+.bars i{flex:1;display:block;background:#4a4a52;border-radius:3px 3px 0 0;min-width:0}
+.bars i.z{background:none}
+.band{position:absolute;top:0;bottom:22px;background:rgba(229,50,43,.13);border:1px solid rgba(229,50,43,.4);border-radius:8px;z-index:0}
+.band span{position:absolute;top:5px;left:50%;transform:translateX(-50%);width:max-content;max-width:150px;text-align:center;font-size:11.5px;font-weight:700;color:#FF8A82;line-height:1.25}
+.plot,.ax{position:relative;z-index:1}
+.band~.plot .bars i{background:#5a5a62}
+.ln{position:absolute;left:0;right:0;border-top:2px dashed #F2B533;z-index:2}
+.ln span{position:absolute;right:0;bottom:3px;font-size:11.5px;font-weight:700;color:#F2B533;background:var(--card);padding:0 4px;border-radius:4px}
+.ax{display:flex;justify-content:space-between;color:#6E6E76;font-size:11.5px;margin-top:6px}
+.pfc2{position:relative;display:grid;gap:0;padding:6px 10px}
+.pfc2 img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid #2A2A2E;box-shadow:0 18px 40px rgba(0,0,0,.55)}
+.pfc2 .t1{transform:rotate(-2.5deg);position:relative;z-index:1}
+.pfc2 .t2{transform:rotate(2deg);width:84%;margin:14px 0 0 auto}.bars i:nth-child(n+14):nth-child(-n+17){background:var(--red)!important}
+.pcap{max-width:640px;margin:26px auto 0;font-weight:600;color:#fff;font-size:clamp(17px,2.2vw,20px)}
+@media(max-width:860px){.pf{grid-template-columns:1fr}.pfc2{max-width:460px;margin:0 auto}}
+@media(max-width:560px){.pfc1{padding:18px 14px 14px}.bars{gap:2px}.plot{height:180px}.band span{font-size:10.5px;max-width:110px}}
 </style></head>
 <body>
 <div class="hd"><div class="wrap gb"><a class="logo" href="shop.html">SHOWROV.STUDIO</a><a class="btn" href="https://showrovai.gumroad.com/l/faceless-creator-bundle" target="_blank" rel="noopener">Get the Bundle &rarr; $29</a></div></div>
 
 <header class="hero" id="top"><div class="fx" aria-hidden="true"><i class="g" style="left:4%;top:13%;width:325px;height:290px;--d:21s;--x:17px;--y:10px;--r0:0deg;--r1:0deg;--o:.9"></i><i class="g" style="left:80%;top:53%;width:313px;height:284px;--d:21s;--x:-37px;--y:-1px;--r0:0deg;--r1:0deg;--o:.9"></i><i class="s" style="left:80%;top:38%;width:27px;height:27px;--d:12s;--x:7px;--y:-54px;--r0:0deg;--r1:27deg;--o:0.35"></i><i class="rg" style="left:80%;top:91%;width:27px;height:27px;--d:12s;--x:-3px;--y:-14px;--r0:-19deg;--r1:155deg;--o:0.45"></i><i class="pl" style="left:87%;top:33%;width:28px;height:28px;--d:12s;--x:18px;--y:-31px;--r0:-2deg;--r1:25deg;--o:0.70"></i><i class="sq" style="left:16%;top:84%;width:31px;height:31px;--d:13s;--x:-23px;--y:-39px;--r0:12deg;--r1:128deg;--o:0.45"></i><i class="s" style="left:95%;top:79%;width:23px;height:23px;--d:9s;--x:0px;--y:-45px;--r0:5deg;--r1:126deg;--o:0.45"></i><i class="rg" style="left:10%;top:60%;width:49px;height:49px;--d:17s;--x:-24px;--y:-50px;--r0:13deg;--r1:120deg;--o:0.55"></i><i class="pl" style="left:80%;top:9%;width:29px;height:29px;--d:13s;--x:15px;--y:-21px;--r0:17deg;--r1:120deg;--o:0.45"></i><i class="s" style="left:10%;top:29%;width:19px;height:19px;--d:17s;--x:28px;--y:-25px;--r0:-6deg;--r1:123deg;--o:0.55"></i><i class="sq" style="left:94%;top:88%;width:32px;height:32px;--d:17s;--x:8px;--y:-14px;--r0:-20deg;--r1:118deg;--o:0.45"></i></div><div class="wrap">
   <div class="eb">FREE GUIDE</div>
-  <h1>How I Make Money Selling Claude Skills With <em>Faceless Content</em></h1>
-  <p>The exact system I use: a faceless Instagram page, a YouTube tutorial channel, and Claude skills sold on Gumroad. From zero to your first sale, step by step. Free.</p>
+  <h1>Earn <em>$100 a Day</em> Selling Claude Skills</h1>
+  <p>How I made $1,466 in 30 days with faceless content and Claude skills, and hit $100+ a day when my reels took off. The full system, free.</p>
   <div class="hb"><a class="btn" href="#toc">Read the guide &darr;</a><a class="btn gh" href="https://showrovai.gumroad.com/l/faceless-creator-bundle" target="_blank" rel="noopener">Skip to the tools &rarr; $29</a></div>
-  <div class="sg"><div><b>176</b><small>sales</small></div><div><b><em>$</em>1,740+</b><small>earned from Claude skills</small></div><div><b><em>$</em>1,247</b><small>in my best month</small></div></div>
-  <div class="note">Real Gumroad numbers, Oct&ndash;Dec 2026.</div>
+  <div class="sg"><div><b><em>$</em>1,466</b><small>in 30 days</small></div><div><b><em>$</em>100+</b><small>on my best days</small></div><div><b>314K+</b><small>Instagram views in 30 days</small></div></div>
+  <div class="note">Real numbers from my Gumroad and Instagram dashboards.</div>
 </div></header>
+
+<section class="sec cen" id="proof"><div class="wrap">
+  <div class="eb">REAL NUMBERS</div>
+  <h2>The Proof</h2>
+  <div class="pf">
+    <div class="pfc1 rv">
+      <small>Daily Gumroad revenue &middot; Nov 7 &ndash; Dec 6</small>
+      <b class="big"><em>$</em>1,466 <span>in 30 days</span></b>
+      <div class="ch">
+        <div class="band" style="left:43.33%;width:13.33%"><span>Reels went viral &rarr; $111/day average</span></div>
+        <div class="plot"><div class="ln" style="bottom:71.43%"><span>$100/day</span></div><div class="bars"><i title="Nov 7: $10" style="height:7.14%"></i><i title="Nov 8: $0" style="height:0.00%" class="z"></i><i title="Nov 9: $100" style="height:71.43%"></i><i title="Nov 10: $0" style="height:0.00%" class="z"></i><i title="Nov 11: $34" style="height:24.29%"></i><i title="Nov 12: $0" style="height:0.00%" class="z"></i><i title="Nov 13: $0" style="height:0.00%" class="z"></i><i title="Nov 14: $0" style="height:0.00%" class="z"></i><i title="Nov 15: $0" style="height:0.00%" class="z"></i><i title="Nov 16: $55" style="height:39.29%"></i><i title="Nov 17: $44" style="height:31.43%"></i><i title="Nov 18: $34" style="height:24.29%"></i><i title="Nov 19: $36" style="height:25.71%"></i><i title="Nov 20: $98" style="height:70.00%"></i><i title="Nov 21: $114" style="height:81.43%"></i><i title="Nov 22: $132" style="height:94.29%"></i><i title="Nov 23: $101" style="height:72.14%"></i><i title="Nov 24: $67" style="height:47.86%"></i><i title="Nov 25: $58" style="height:41.43%"></i><i title="Nov 26: $31" style="height:22.14%"></i><i title="Nov 27: $0" style="height:0.00%" class="z"></i><i title="Nov 28: $12" style="height:8.57%"></i><i title="Nov 29: $123" style="height:87.86%"></i><i title="Nov 30: $112" style="height:80.00%"></i><i title="Dec 1: $83" style="height:59.29%"></i><i title="Dec 2: $54" style="height:38.57%"></i><i title="Dec 3: $113" style="height:80.71%"></i><i title="Dec 4: $24" style="height:17.14%"></i><i title="Dec 5: $6" style="height:4.29%"></i><i title="Dec 6: $30" style="height:21.43%"></i></div></div>
+        <div class="ax"><span>Nov 7</span><span>Nov 14</span><span>Nov 21</span><span>Nov 28</span><span>Dec 6</span></div>
+      </div>
+    </div>
+    <div class="pfc2 rv">
+      <img class="t1" src="proof-gumroad.jpg" alt="Gumroad dashboard: 6,975 views and $1,466.36 total" loading="lazy">
+      <img class="t2" src="proof-instagram.jpg" alt="Instagram dashboard: 314.3K views in the last 30 days" loading="lazy">
+    </div>
+  </div>
+  <p class="pcap">When the views come, the sales follow. That's the whole game.</p>
+</div></section>
 
 <section class="sec cen" id="toc"><div class="wrap">
   <div class="eb">IN THIS GUIDE</div>
@@ -259,7 +306,7 @@ footer p,footer a{color:var(--mut);font-size:14px}footer a:hover{color:var(--red
 <section class="sec" id="p01"><div class="wrap"><div class="rd">
   <div class="eb">PART 01 &middot; MY SYSTEM IN ONE PICTURE</div>
   <h2>Three parts. One machine.</h2>
-  <p>I don't show my face. I don't run ads. I don't edit videos by hand. I just keep three things running:</p>
+  <p>I don't show my face. I don't run ads. In my last 30 days, faceless reels got 314K+ views and made $1,466 in sales.</p>
   <div class="cg c3">
     <div class="cd rv"><i>Card 1</i><h4>The Product</h4><p>Claude skills: small files that teach Claude to do one job really well. I build them once and sell them forever.</p></div>
     <div class="cd rv"><i>Card 2</i><h4>The Reels</h4><p>A faceless Instagram page. Short reels bring new people every day and send them to my link in bio.</p></div>
