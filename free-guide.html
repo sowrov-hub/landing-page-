@@ -252,20 +252,37 @@ footer p,footer a{color:var(--mut);font-size:14px}footer a:hover{color:var(--red
 .pcap{max-width:640px;margin:26px auto 0;font-weight:600;color:#fff;font-size:clamp(17px,2.2vw,20px)}
 @media(max-width:860px){.pf{grid-template-columns:1fr}.pfc2{max-width:460px;margin:0 auto}}
 @media(max-width:560px){.pfc1{padding:18px 14px 14px}.bars{gap:2px}.plot{height:180px}.band span{font-size:10.5px;max-width:110px}}
+
+body{padding-bottom:96px}
+html{overflow-x:hidden}.sl{display:none;overflow-x:clip}
+.sl.on{display:block;animation:sIn .45s ease both}
+.sl.on.bk{animation-name:sInB}
+@keyframes sIn{from{opacity:0;transform:translateX(34px)}to{opacity:1;transform:none}}
+@keyframes sInB{from{opacity:0;transform:translateX(-34px)}to{opacity:1;transform:none}}
+.sl .rv{opacity:1!important;transform:none!important}
+.sn{position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(9,9,10,.94);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-top:1px solid var(--line)}
+.sp{height:3px;background:#1d1d21}.sp i{display:block;height:100%;width:0;background:var(--red);transition:width .4s ease}
+.sni{display:flex;align-items:center;justify-content:space-between;gap:12px;height:68px}
+.sni .btn{height:44px;margin:0;white-space:nowrap}
+.sni .btn[disabled]{opacity:.35;cursor:default}
+.sm{flex:1;text-align:center;min-width:0;line-height:1.25}
+.sm b{display:block;font-size:14px;letter-spacing:-.01em}
+.sm small{display:block;color:var(--mut);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:560px){.sni .btn{padding:0 16px;font-size:14px}.sm small{display:none}}
 </style></head>
 <body>
 <div class="hd"><div class="wrap gb"><a class="logo" href="shop.html">SHOWROV.STUDIO</a><a class="btn" href="https://showrovai.gumroad.com/l/faceless-creator-bundle" target="_blank" rel="noopener">Get the Bundle &rarr; $29</a></div></div>
 
-<header class="hero" id="top"><div class="fx" aria-hidden="true"><i class="g" style="left:4%;top:13%;width:325px;height:290px;--d:21s;--x:17px;--y:10px;--r0:0deg;--r1:0deg;--o:.9"></i><i class="g" style="left:80%;top:53%;width:313px;height:284px;--d:21s;--x:-37px;--y:-1px;--r0:0deg;--r1:0deg;--o:.9"></i><i class="s" style="left:80%;top:38%;width:27px;height:27px;--d:12s;--x:7px;--y:-54px;--r0:0deg;--r1:27deg;--o:0.35"></i><i class="rg" style="left:80%;top:91%;width:27px;height:27px;--d:12s;--x:-3px;--y:-14px;--r0:-19deg;--r1:155deg;--o:0.45"></i><i class="pl" style="left:87%;top:33%;width:28px;height:28px;--d:12s;--x:18px;--y:-31px;--r0:-2deg;--r1:25deg;--o:0.70"></i><i class="sq" style="left:16%;top:84%;width:31px;height:31px;--d:13s;--x:-23px;--y:-39px;--r0:12deg;--r1:128deg;--o:0.45"></i><i class="s" style="left:95%;top:79%;width:23px;height:23px;--d:9s;--x:0px;--y:-45px;--r0:5deg;--r1:126deg;--o:0.45"></i><i class="rg" style="left:10%;top:60%;width:49px;height:49px;--d:17s;--x:-24px;--y:-50px;--r0:13deg;--r1:120deg;--o:0.55"></i><i class="pl" style="left:80%;top:9%;width:29px;height:29px;--d:13s;--x:15px;--y:-21px;--r0:17deg;--r1:120deg;--o:0.45"></i><i class="s" style="left:10%;top:29%;width:19px;height:19px;--d:17s;--x:28px;--y:-25px;--r0:-6deg;--r1:123deg;--o:0.55"></i><i class="sq" style="left:94%;top:88%;width:32px;height:32px;--d:17s;--x:8px;--y:-14px;--r0:-20deg;--r1:118deg;--o:0.45"></i></div><div class="wrap">
+<header class="hero sl" id="top"><div class="fx" aria-hidden="true"><i class="g" style="left:4%;top:13%;width:325px;height:290px;--d:21s;--x:17px;--y:10px;--r0:0deg;--r1:0deg;--o:.9"></i><i class="g" style="left:80%;top:53%;width:313px;height:284px;--d:21s;--x:-37px;--y:-1px;--r0:0deg;--r1:0deg;--o:.9"></i><i class="s" style="left:80%;top:38%;width:27px;height:27px;--d:12s;--x:7px;--y:-54px;--r0:0deg;--r1:27deg;--o:0.35"></i><i class="rg" style="left:80%;top:91%;width:27px;height:27px;--d:12s;--x:-3px;--y:-14px;--r0:-19deg;--r1:155deg;--o:0.45"></i><i class="pl" style="left:87%;top:33%;width:28px;height:28px;--d:12s;--x:18px;--y:-31px;--r0:-2deg;--r1:25deg;--o:0.70"></i><i class="sq" style="left:16%;top:84%;width:31px;height:31px;--d:13s;--x:-23px;--y:-39px;--r0:12deg;--r1:128deg;--o:0.45"></i><i class="s" style="left:95%;top:79%;width:23px;height:23px;--d:9s;--x:0px;--y:-45px;--r0:5deg;--r1:126deg;--o:0.45"></i><i class="rg" style="left:10%;top:60%;width:49px;height:49px;--d:17s;--x:-24px;--y:-50px;--r0:13deg;--r1:120deg;--o:0.55"></i><i class="pl" style="left:80%;top:9%;width:29px;height:29px;--d:13s;--x:15px;--y:-21px;--r0:17deg;--r1:120deg;--o:0.45"></i><i class="s" style="left:10%;top:29%;width:19px;height:19px;--d:17s;--x:28px;--y:-25px;--r0:-6deg;--r1:123deg;--o:0.55"></i><i class="sq" style="left:94%;top:88%;width:32px;height:32px;--d:17s;--x:8px;--y:-14px;--r0:-20deg;--r1:118deg;--o:0.45"></i></div><div class="wrap">
   <div class="eb">FREE GUIDE</div>
   <h1>Earn <em>$100 a Day</em> Selling Claude Skills</h1>
   <p>How I made $1,466 in 30 days with faceless content and Claude skills, and hit $100+ a day when my reels took off. The full system, free.</p>
-  <div class="hb"><a class="btn" href="#toc">Read the guide &darr;</a><a class="btn gh" href="https://showrovai.gumroad.com/l/faceless-creator-bundle" target="_blank" rel="noopener">Skip to the tools &rarr; $29</a></div>
+  <div class="hb"><a class="btn" href="#proof">Read the guide &darr;</a><a class="btn gh" href="https://showrovai.gumroad.com/l/faceless-creator-bundle" target="_blank" rel="noopener">Skip to the tools &rarr; $29</a></div>
   <div class="sg"><div><b><em>$</em>1,466</b><small>in 30 days</small></div><div><b><em>$</em>100+</b><small>on my best days</small></div><div><b>314K+</b><small>Instagram views in 30 days</small></div></div>
   <div class="note">Real numbers from my Gumroad and Instagram dashboards.</div>
 </div></header>
 
-<section class="sec cen" id="proof"><div class="wrap">
+<section class="sec cen sl" id="proof"><div class="wrap">
   <div class="eb">REAL NUMBERS</div>
   <h2>The Proof</h2>
   <div class="pf">
@@ -286,7 +303,7 @@ footer p,footer a{color:var(--mut);font-size:14px}footer a:hover{color:var(--red
   <p class="pcap">When the views come, the sales follow. That's the whole game.</p>
 </div></section>
 
-<section class="sec cen" id="toc"><div class="wrap">
+<section class="sec cen sl" id="toc"><div class="wrap">
   <div class="eb">IN THIS GUIDE</div>
   <h2>Ten parts. One system.</h2>
   <div class="toc">
@@ -301,9 +318,10 @@ footer p,footer a{color:var(--mut);font-size:14px}footer a:hover{color:var(--red
     <a href="#p09"><i>09</i>Mistakes I made (so you don't)</a>
     <a href="#p10"><i>10</i>The tools I use</a>
   </div>
+  <a class="btn" href="#p01" style="margin-top:26px">Start with Part 01 &rarr;</a>
 </div></section>
 
-<section class="sec" id="p01"><div class="wrap"><div class="rd">
+<section class="sec sl" id="p01"><div class="wrap"><div class="rd">
   <div class="eb">PART 01 &middot; MY SYSTEM IN ONE PICTURE</div>
   <h2>Three parts. One machine.</h2>
   <p>I don't show my face. I don't run ads. In my last 30 days, faceless reels got 314K+ views and made $1,466 in sales.</p>
@@ -317,7 +335,7 @@ footer p,footer a{color:var(--mut);font-size:14px}footer a:hover{color:var(--red
   <div class="cta rv"><p>Want the tools that do this for you?<small>The Faceless Creator Bundle &middot; $29 one-time</small></p><a class="btn" href="https://showrovai.gumroad.com/l/faceless-creator-bundle" target="_blank" rel="noopener">Get the Bundle &rarr; $29</a></div>
 </div></div></section>
 
-<section class="sec" id="p02"><div class="wrap"><div class="rd">
+<section class="sec sl" id="p02"><div class="wrap"><div class="rd">
   <div class="eb">PART 02 &middot; PICK WHAT TO SELL</div>
   <h2>Sell what people are already trying to make.</h2>
   <p>The easiest products to sell are the ones that save people from something hard. Right now, millions of people want to make videos, content and designs with AI, but they don't know the steps. A Claude skill gives them the steps, packed into one file.</p>
@@ -336,7 +354,7 @@ footer p,footer a{color:var(--mut);font-size:14px}footer a:hover{color:var(--red
   <div class="cta rv"><p>Want the tools that do this for you?<small>The Faceless Creator Bundle &middot; $29 one-time</small></p><a class="btn" href="https://showrovai.gumroad.com/l/faceless-creator-bundle" target="_blank" rel="noopener">Get the Bundle &rarr; $29</a></div>
 </div></div></section>
 
-<section class="sec" id="p03"><div class="wrap"><div class="rd">
+<section class="sec sl" id="p03"><div class="wrap"><div class="rd">
   <div class="eb">PART 03 &middot; BUILD YOUR PRODUCT WITH CLAUDE</div>
   <h2>You don't need to code. You need a clear process.</h2>
   <ol class="ol">
@@ -351,7 +369,7 @@ footer p,footer a{color:var(--mut);font-size:14px}footer a:hover{color:var(--red
   <div class="cta rv"><p>Want the tools that do this for you?<small>The Faceless Creator Bundle &middot; $29 one-time</small></p><a class="btn" href="https://showrovai.gumroad.com/l/faceless-creator-bundle" target="_blank" rel="noopener">Get the Bundle &rarr; $29</a></div>
 </div></div></section>
 
-<section class="sec" id="p04"><div class="wrap"><div class="rd">
+<section class="sec sl" id="p04"><div class="wrap"><div class="rd">
   <div class="eb">PART 04 &middot; SET UP YOUR GUMROAD PAGE</div>
   <h2>A simple page that sells while you sleep.</h2>
   <ol class="ol">
@@ -366,7 +384,7 @@ footer p,footer a{color:var(--mut);font-size:14px}footer a:hover{color:var(--red
   <div class="cta rv"><p>Want the tools that do this for you?<small>The Faceless Creator Bundle &middot; $29 one-time</small></p><a class="btn" href="https://showrovai.gumroad.com/l/faceless-creator-bundle" target="_blank" rel="noopener">Get the Bundle &rarr; $29</a></div>
 </div></div></section>
 
-<section class="sec" id="p05"><div class="fx" aria-hidden="true"><i class="g" style="left:1%;top:16%;width:281px;height:352px;--d:16s;--x:-1px;--y:-18px;--r0:0deg;--r1:0deg;--o:.9"></i><i class="g" style="left:79%;top:32%;width:415px;height:269px;--d:16s;--x:15px;--y:31px;--r0:0deg;--r1:0deg;--o:.9"></i><i class="s" style="left:96%;top:73%;width:26px;height:26px;--d:16s;--x:2px;--y:-43px;--r0:-18deg;--r1:27deg;--o:0.55"></i><i class="rg" style="left:90%;top:58%;width:55px;height:55px;--d:17s;--x:-20px;--y:-25px;--r0:-9deg;--r1:80deg;--o:0.45"></i><i class="pl" style="left:4%;top:21%;width:14px;height:14px;--d:17s;--x:2px;--y:-37px;--r0:12deg;--r1:66deg;--o:0.70"></i><i class="sq" style="left:96%;top:79%;width:27px;height:27px;--d:14s;--x:-7px;--y:-32px;--r0:-10deg;--r1:122deg;--o:0.70"></i><i class="s" style="left:87%;top:39%;width:34px;height:34px;--d:16s;--x:2px;--y:-28px;--r0:2deg;--r1:136deg;--o:0.70"></i><i class="rg" style="left:94%;top:88%;width:48px;height:48px;--d:12s;--x:30px;--y:-40px;--r0:-10deg;--r1:88deg;--o:0.70"></i><i class="pl" style="left:96%;top:43%;width:23px;height:23px;--d:12s;--x:1px;--y:-28px;--r0:3deg;--r1:39deg;--o:0.55"></i></div><div class="wrap"><div class="rd">
+<section class="sec sl" id="p05"><div class="fx" aria-hidden="true"><i class="g" style="left:1%;top:16%;width:281px;height:352px;--d:16s;--x:-1px;--y:-18px;--r0:0deg;--r1:0deg;--o:.9"></i><i class="g" style="left:79%;top:32%;width:415px;height:269px;--d:16s;--x:15px;--y:31px;--r0:0deg;--r1:0deg;--o:.9"></i><i class="s" style="left:96%;top:73%;width:26px;height:26px;--d:16s;--x:2px;--y:-43px;--r0:-18deg;--r1:27deg;--o:0.55"></i><i class="rg" style="left:90%;top:58%;width:55px;height:55px;--d:17s;--x:-20px;--y:-25px;--r0:-9deg;--r1:80deg;--o:0.45"></i><i class="pl" style="left:4%;top:21%;width:14px;height:14px;--d:17s;--x:2px;--y:-37px;--r0:12deg;--r1:66deg;--o:0.70"></i><i class="sq" style="left:96%;top:79%;width:27px;height:27px;--d:14s;--x:-7px;--y:-32px;--r0:-10deg;--r1:122deg;--o:0.70"></i><i class="s" style="left:87%;top:39%;width:34px;height:34px;--d:16s;--x:2px;--y:-28px;--r0:2deg;--r1:136deg;--o:0.70"></i><i class="rg" style="left:94%;top:88%;width:48px;height:48px;--d:12s;--x:30px;--y:-40px;--r0:-10deg;--r1:88deg;--o:0.70"></i><i class="pl" style="left:96%;top:43%;width:23px;height:23px;--d:12s;--x:1px;--y:-28px;--r0:3deg;--r1:39deg;--o:0.55"></i></div><div class="wrap"><div class="rd">
   <div class="eb">PART 05 &middot; START YOUR FACELESS INSTAGRAM PAGE</div>
   <h2>Reels bring the people.</h2>
   <p>A faceless page posts short motion-graphic reels with a voiceover and captions. No camera, no face. People follow the ideas, not the person.</p>
@@ -389,7 +407,7 @@ footer p,footer a{color:var(--mut);font-size:14px}footer a:hover{color:var(--red
   <div class="cta rv"><p>Want the tools that do this for you?<small>The Faceless Creator Bundle &middot; $29 one-time</small></p><a class="btn" href="https://showrovai.gumroad.com/l/faceless-creator-bundle" target="_blank" rel="noopener">Get the Bundle &rarr; $29</a></div>
 </div></div></section>
 
-<section class="sec" id="p06"><div class="wrap"><div class="rd">
+<section class="sec sl" id="p06"><div class="wrap"><div class="rd">
   <div class="eb">PART 06 &middot; START YOUR YOUTUBE TUTORIAL CHANNEL</div>
   <h2>Tutorials build trust and keep selling.</h2>
   <p>Reels are fast attention. YouTube is slow money that keeps coming. A tutorial that ranks for "how to make X with Claude" can bring buyers for months.</p>
@@ -410,7 +428,7 @@ footer p,footer a{color:var(--mut);font-size:14px}footer a:hover{color:var(--red
   <div class="cta rv"><p>Want the tools that do this for you?<small>The Faceless Creator Bundle &middot; $29 one-time</small></p><a class="btn" href="https://showrovai.gumroad.com/l/faceless-creator-bundle" target="_blank" rel="noopener">Get the Bundle &rarr; $29</a></div>
 </div></div></section>
 
-<section class="sec" id="p07"><div class="wrap"><div class="rd">
+<section class="sec sl" id="p07"><div class="wrap"><div class="rd">
   <div class="eb">PART 07 &middot; CONNECT EVERYTHING INTO ONE FUNNEL</div>
   <h2>Every post points to one place.</h2>
   <div class="fn">
@@ -424,7 +442,7 @@ footer p,footer a{color:var(--mut);font-size:14px}footer a:hover{color:var(--red
   <div class="cta rv"><p>Want the tools that do this for you?<small>The Faceless Creator Bundle &middot; $29 one-time</small></p><a class="btn" href="https://showrovai.gumroad.com/l/faceless-creator-bundle" target="_blank" rel="noopener">Get the Bundle &rarr; $29</a></div>
 </div></div></section>
 
-<section class="sec" id="p08"><div class="wrap"><div class="rd">
+<section class="sec sl" id="p08"><div class="wrap"><div class="rd">
   <div class="eb">PART 08 &middot; YOUR FIRST 30 DAYS</div>
   <h2>The plan.</h2>
   <div class="cg c4">
@@ -437,7 +455,7 @@ footer p,footer a{color:var(--mut);font-size:14px}footer a:hover{color:var(--red
   <div class="cta rv"><p>Want the tools that do this for you?<small>The Faceless Creator Bundle &middot; $29 one-time</small></p><a class="btn" href="https://showrovai.gumroad.com/l/faceless-creator-bundle" target="_blank" rel="noopener">Get the Bundle &rarr; $29</a></div>
 </div></div></section>
 
-<section class="sec" id="p09"><div class="wrap"><div class="rd">
+<section class="sec sl" id="p09"><div class="wrap"><div class="rd">
   <div class="eb">PART 09 &middot; MISTAKES I MADE (SO YOU DON'T)</div>
   <h2>Five mistakes. Five fixes.</h2>
   <div class="mk">
@@ -450,7 +468,7 @@ footer p,footer a{color:var(--mut);font-size:14px}footer a:hover{color:var(--red
   <div class="cta rv"><p>Want the tools that do this for you?<small>The Faceless Creator Bundle &middot; $29 one-time</small></p><a class="btn" href="https://showrovai.gumroad.com/l/faceless-creator-bundle" target="_blank" rel="noopener">Get the Bundle &rarr; $29</a></div>
 </div></div></section>
 
-<section class="sec cen" id="p10"><div class="fx" aria-hidden="true"><i class="g" style="left:7%;top:21%;width:354px;height:414px;--d:21s;--x:40px;--y:24px;--r0:0deg;--r1:0deg;--o:.9"></i><i class="g" style="left:62%;top:6%;width:380px;height:326px;--d:22s;--x:-11px;--y:-26px;--r0:0deg;--r1:0deg;--o:.9"></i><i class="s" style="left:95%;top:85%;width:29px;height:29px;--d:11s;--x:-16px;--y:-20px;--r0:-11deg;--r1:153deg;--o:0.70"></i><i class="rg" style="left:12%;top:79%;width:26px;height:26px;--d:9s;--x:-11px;--y:-59px;--r0:-3deg;--r1:141deg;--o:0.70"></i><i class="pl" style="left:8%;top:50%;width:27px;height:27px;--d:10s;--x:-28px;--y:-52px;--r0:11deg;--r1:75deg;--o:0.55"></i><i class="sq" style="left:89%;top:68%;width:27px;height:27px;--d:15s;--x:6px;--y:-38px;--r0:14deg;--r1:124deg;--o:0.45"></i><i class="s" style="left:80%;top:81%;width:24px;height:24px;--d:11s;--x:14px;--y:-40px;--r0:14deg;--r1:46deg;--o:0.45"></i><i class="rg" style="left:88%;top:19%;width:66px;height:66px;--d:10s;--x:0px;--y:-20px;--r0:10deg;--r1:42deg;--o:0.55"></i><i class="pl" style="left:8%;top:41%;width:16px;height:16px;--d:15s;--x:19px;--y:-34px;--r0:-13deg;--r1:31deg;--o:0.35"></i><i class="s" style="left:90%;top:68%;width:26px;height:26px;--d:12s;--x:-28px;--y:-41px;--r0:-20deg;--r1:39deg;--o:0.35"></i></div><div class="wrap">
+<section class="sec cen sl" id="p10"><div class="fx" aria-hidden="true"><i class="g" style="left:7%;top:21%;width:354px;height:414px;--d:21s;--x:40px;--y:24px;--r0:0deg;--r1:0deg;--o:.9"></i><i class="g" style="left:62%;top:6%;width:380px;height:326px;--d:22s;--x:-11px;--y:-26px;--r0:0deg;--r1:0deg;--o:.9"></i><i class="s" style="left:95%;top:85%;width:29px;height:29px;--d:11s;--x:-16px;--y:-20px;--r0:-11deg;--r1:153deg;--o:0.70"></i><i class="rg" style="left:12%;top:79%;width:26px;height:26px;--d:9s;--x:-11px;--y:-59px;--r0:-3deg;--r1:141deg;--o:0.70"></i><i class="pl" style="left:8%;top:50%;width:27px;height:27px;--d:10s;--x:-28px;--y:-52px;--r0:11deg;--r1:75deg;--o:0.55"></i><i class="sq" style="left:89%;top:68%;width:27px;height:27px;--d:15s;--x:6px;--y:-38px;--r0:14deg;--r1:124deg;--o:0.45"></i><i class="s" style="left:80%;top:81%;width:24px;height:24px;--d:11s;--x:14px;--y:-40px;--r0:14deg;--r1:46deg;--o:0.45"></i><i class="rg" style="left:88%;top:19%;width:66px;height:66px;--d:10s;--x:0px;--y:-20px;--r0:10deg;--r1:42deg;--o:0.55"></i><i class="pl" style="left:8%;top:41%;width:16px;height:16px;--d:15s;--x:19px;--y:-34px;--r0:-13deg;--r1:31deg;--o:0.35"></i><i class="s" style="left:90%;top:68%;width:26px;height:26px;--d:12s;--x:-28px;--y:-41px;--r0:-20deg;--r1:39deg;--o:0.35"></i></div><div class="wrap">
   <div class="eb">THE FACELESS CREATOR BUNDLE</div>
   <h2>The two skills that run my content.</h2>
   <p class="sub">Everything in this guide, Claude Code does for you. You bring the idea and your voice.</p>
@@ -466,7 +484,7 @@ footer p,footer a{color:var(--mut);font-size:14px}footer a:hover{color:var(--red
     <p>Works with Claude Code + ElevenLabs.</p></div>
 </div></section>
 
-<section class="sec cen" id="faq"><div class="wrap">
+<section class="sec cen sl" id="faq"><div class="wrap">
   <h2>Questions</h2>
   <div class="fq" style="text-align:left">
     <details><summary>Do I need to know how to code?</summary><p>No. You talk to Claude in plain words. The skills handle the code.</p></details>
@@ -479,6 +497,27 @@ footer p,footer a{color:var(--mut);font-size:14px}footer a:hover{color:var(--red
   <div class="fl"><a href="shop.html">All products</a><a href="https://instagram.com/showrov.studio" target="_blank" rel="noopener">Instagram @showrov.studio</a><a href="mailto:showrovsa099@gmail.com">showrovsa099@gmail.com</a></div>
 </div></footer>
 
+<div class="sn"><div class="sp"><i id="spb"></i></div><div class="wrap sni"><button type="button" class="btn gh" id="bk">&larr; Back</button><div class="sm"><b id="sc">1 / 1</b><small id="st"></small></div><button type="button" class="btn" id="nx">Next &rarr;</button></div></div>
+<script>
+(function(){
+var sl=[].slice.call(document.querySelectorAll('.sl')),i=0,bk=document.getElementById('bk'),nx=document.getElementById('nx'),sc=document.getElementById('sc'),st=document.getElementById('st'),pb=document.getElementById('spb');
+var GUM='https://showrovai.gumroad.com/l/faceless-creator-bundle';
+function ttl(el){var e=el.querySelector('.eb');if(el.id==='faq')return 'FAQ';return e?e.textContent.replace(/^\s+/,''):''}
+function idx(id){for(var k=0;k<sl.length;k++)if(sl[k].id===id)return k;return -1}
+function go(n,back,noScroll){if(n<0||n>=sl.length)return;var old=sl[i];old.classList.remove('on','bk');i=n;var el=sl[i];el.classList.remove('bk');if(back)el.classList.add('bk');el.classList.add('on');
+sc.textContent=(i+1)+' / '+sl.length;st.textContent=ttl(el);pb.style.width=((i+1)/sl.length*100)+'%';
+bk.disabled=i===0;nx.innerHTML=i===sl.length-1?'Get the Bundle &rarr;':'Next &rarr;';
+try{history.replaceState(null,'',i===0?location.pathname:'#'+el.id)}catch(e){}
+if(!noScroll)window.scrollTo(0,0)}
+nx.addEventListener('click',function(){if(i===sl.length-1){window.open(GUM,'_blank','noopener');return}go(i+1,false)});
+bk.addEventListener('click',function(){go(i-1,true)});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;var k=idx(a.getAttribute('href').slice(1));if(k>-1){e.preventDefault();go(k,k<i)}});
+document.addEventListener('keydown',function(e){if(e.key==='ArrowRight')nx.click();else if(e.key==='ArrowLeft')bk.click()});
+var x0=0,y0=0;document.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;y0=e.touches[0].clientY},{passive:true});
+document.addEventListener('touchend',function(e){var dx=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;if(Math.abs(dx)>70&&Math.abs(dx)>Math.abs(dy)*1.6){if(dx<0)nx.click();else bk.click()}},{passive:true});
+var h=(location.hash||'').slice(1),k=idx(h);go(k>-1?k:0,false,true);
+})();
+</script>
 <script>
 (function(){document.documentElement.classList.add('nojs');if('IntersectionObserver' in window){document.documentElement.classList.remove('nojs');var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1});document.querySelectorAll('.rv').forEach(function(el){io.observe(el)})}})();
 </script>
