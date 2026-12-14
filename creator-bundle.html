@@ -181,7 +181,12 @@ footer p,footer a{color:var(--mut);font-size:14px}footer a:hover{color:var(--red
 .bin h4{margin:18px 0 0;font:700 16px 'DM Sans',sans-serif;letter-spacing:-.02em}
 .bin h4 span{margin-left:8px;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#fff;background:rgba(229,50,43,.18);border:1px solid #3A3A40;border-radius:99px;padding:3px 9px}
 @media(max-width:760px){.bb{grid-template-columns:1fr}}
-#watch .cb{display:none}</style></head><body>
+#watch .cb{display:none}.yt{position:relative;max-width:860px;margin:34px auto 0;aspect-ratio:16/9;border-radius:20px;overflow:hidden;border:1px solid var(--line);background:#000;cursor:pointer}
+.yt img,.yt iframe{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0}
+.yt button{position:absolute;inset:0;width:100%;height:100%;background:rgba(0,0,0,.18);border:0;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.yt button i{width:76px;height:76px;border-radius:50%;background:var(--red);display:block;position:relative;box-shadow:0 8px 30px rgba(0,0,0,.5)}
+.yt button i:after{content:"";position:absolute;left:31px;top:23px;border-left:22px solid #fff;border-top:15px solid transparent;border-bottom:15px solid transparent}
+</style></head><body>
 <div class="hd">
 <nav><div class="wrap"><a class="logo" href="#top">SHOWROV.STUDIO</a>
 <div class="links"><a class="on" href="#top">Home</a><a href="#watch">What you'll make</a><a href="#proof">Proof</a><a href="#bundle">Bundle</a><a href="#faq">FAQ</a></div>
@@ -211,6 +216,14 @@ footer p,footer a{color:var(--mut);font-size:14px}footer a:hover{color:var(--red
   <div class="pf"><div><b>314K+</b><small>Instagram views in 30 days</small></div><div><b><em>$</em>2,516</b><small>earned in 6 weeks</small></div><div><b><em>$</em>100+</b><small>on my best days</small></div></div>
   <div class="ps"><figure class="rv"><img src="proof-gumroad-new.jpg" alt="Gumroad dashboard" loading="lazy"></figure><figure class="rv"><img src="proof-instagram.jpg" alt="Instagram dashboard: 314.3K views in the last 30 days" loading="lazy"></figure></div>
   <p class="pnote">Real screenshots from my Gumroad and Instagram.</p>
+</div></section>
+
+<section class="sec cen" id="tutorial"><div class="wrap">
+  <div class="eb">TUTORIAL</div>
+  <h2>Watch how a skill works.</h2>
+  <p class="sub">Full video on my channel. From your first idea to a finished video.</p>
+  <div class="yt rv" id="yt" data-id="2msEw5lMGN0"><img src="https://i.ytimg.com/vi/2msEw5lMGN0/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/2msEw5lMGN0/hqdefault.jpg'" alt="How to Make In This Town Videos with Claude" loading="lazy"><button type="button" aria-label="Play video"><i></i></button></div>
+  <p class="pnote">How to Make &ldquo;In This Town&rdquo; Videos with Claude &middot; 32K views</p>
 </div></section>
 
 <section class="sec" id="bundle"><div class="fx" aria-hidden="true"><i class="g" style="left:1%;top:16%;width:281px;height:352px;--d:16s;--x:-1px;--y:-18px;--r0:0deg;--r1:0deg;--o:.9"></i><i class="g" style="left:79%;top:32%;width:415px;height:269px;--d:16s;--x:15px;--y:31px;--r0:0deg;--r1:0deg;--o:.9"></i><i class="s" style="left:96%;top:73%;width:26px;height:26px;--d:16s;--x:2px;--y:-43px;--r0:-18deg;--r1:27deg;--o:0.55"></i><i class="rg" style="left:90%;top:58%;width:55px;height:55px;--d:17s;--x:-20px;--y:-25px;--r0:-9deg;--r1:80deg;--o:0.45"></i><i class="pl" style="left:4%;top:21%;width:14px;height:14px;--d:17s;--x:2px;--y:-37px;--r0:12deg;--r1:66deg;--o:0.70"></i><i class="sq" style="left:96%;top:79%;width:27px;height:27px;--d:14s;--x:-7px;--y:-32px;--r0:-10deg;--r1:122deg;--o:0.70"></i><i class="s" style="left:87%;top:39%;width:34px;height:34px;--d:16s;--x:2px;--y:-28px;--r0:2deg;--r1:136deg;--o:0.70"></i><i class="rg" style="left:94%;top:88%;width:48px;height:48px;--d:12s;--x:30px;--y:-40px;--r0:-10deg;--r1:88deg;--o:0.70"></i><i class="pl" style="left:96%;top:43%;width:23px;height:23px;--d:12s;--x:1px;--y:-28px;--r0:3deg;--r1:39deg;--o:0.55"></i></div><div class="wrap">
@@ -282,3 +295,4 @@ var q=document.querySelectorAll('.cb');q[0].addEventListener('click',function(){
 function init(){items[0].scrollIntoView({inline:'center',block:'nearest'});window.scrollTo(0,window.scrollY);pick()}
 var seen=false;new IntersectionObserver(function(e){if(e[0].isIntersecting&&!seen){seen=true;car.scrollLeft=0;pick()}else if(!e[0].isIntersecting&&act>=0){/* keep */}},{threshold:.3}).observe(car);
 car.scrollLeft=0;})();</script>
+<script>(function(){var y=document.getElementById('yt');if(!y)return;y.addEventListener('click',function(){var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+y.getAttribute('data-id')+'?autoplay=1&rel=0&modestbranding=1&playsinline=1';f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;f.title='Tutorial';y.innerHTML='';y.appendChild(f)},{once:true})})();</script>
